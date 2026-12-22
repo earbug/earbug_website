@@ -1,0 +1,128 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": [
+          "9352Q39RR6.com.earbug.applemusic",
+          "9352Q39RR6.com.earbug.spotify"
+        ],
+        "components": [
+          {
+            "/": "/jukebox-guest/notifications*",
+            "exclude": true,
+            "comment": "Web-only notification preferences page linked from email; must stay in the browser."
+          },
+          {
+            "/": "/jukebox-guest/guest-player*",
+            "exclude": true,
+            "comment": "Web-only guest player route; stays in browser."
+          },
+          {
+            "/": "/jukebox-guest/demo*",
+            "exclude": true,
+            "comment": "Web-only guest demo route; stays in browser."
+          },
+          {
+            "/": "/jukebox/*/session*",
+            "exclude": true,
+            "comment": "Live web jukebox session route; stays in browser."
+          },
+          {
+            "/": "/mixtape/new*",
+            "exclude": true,
+            "comment": "Web-only mixtape creation page; stays in browser."
+          },
+          {
+            "/": "/sherpa/new*",
+            "exclude": true,
+            "comment": "Web-only sherpa creation page; stays in browser."
+          },
+          {
+            "/": "/webapp/jukebox/*/session*",
+            "exclude": true,
+            "comment": "Legacy live web jukebox session route; stays in browser."
+          },
+          {
+            "/": "/webapp/mixtape/new*",
+            "exclude": true,
+            "comment": "Legacy web-only mixtape creation route; stays in browser."
+          },
+          {
+            "/": "/webapp/sherpa/new*",
+            "exclude": true,
+            "comment": "Legacy web-only sherpa creation route; stays in browser."
+          },
+          {
+            "/": "/invitations*",
+            "comment": "Open a legacy jukebox invitation link."
+          },
+          {
+            "/": "/jukebox-guest/*",
+            "comment": "Join a jukebox from a scanned QR code."
+          },
+          {
+            "/": "/playlist-guest/*",
+            "comment": "Open a shared playlist."
+          },
+          {
+            "/": "/radio-show/*/preview*",
+            "comment": "Open a legacy sherpa preview link."
+          },
+          {
+            "/": "/playlist/*",
+            "comment": "Open a shared playlist bottom sheet (#822)."
+          },
+          {
+            "/": "/jukebox/*",
+            "comment": "Open a shared jukebox bottom sheet (#822)."
+          },
+          {
+            "/": "/sherpa/*",
+            "comment": "Open a shared sherpa bottom sheet (#822)."
+          },
+          {
+            "/": "/mixtape/*",
+            "comment": "Open a shared mixtape bottom sheet (#822)."
+          },
+          {
+            "/": "/article/*",
+            "comment": "Open a shared article bottom sheet (#822)."
+          },
+          {
+            "/": "/merch/*",
+            "comment": "Open a shared merch bottom sheet (#822)."
+          },
+          {
+            "/": "/webapp/radio-show/*/preview*",
+            "comment": "Open a legacy /webapp sherpa preview link."
+          },
+          {
+            "/": "/webapp/playlist/*",
+            "comment": "Open a legacy /webapp shared playlist link."
+          },
+          {
+            "/": "/webapp/jukebox/*",
+            "comment": "Open a legacy /webapp shared jukebox link."
+          },
+          {
+            "/": "/webapp/sherpa/*",
+            "comment": "Open a legacy /webapp shared sherpa link."
+          },
+          {
+            "/": "/webapp/mixtape/*",
+            "comment": "Open a legacy /webapp shared mixtape link."
+          },
+          {
+            "/": "/webapp/article/*",
+            "comment": "Open a legacy /webapp shared article link."
+          },
+          {
+            "/": "/webapp/merch/*",
+            "comment": "Open a legacy /webapp shared merch link."
+          }
+        ]
+      }
+    ]
+  }
+}
