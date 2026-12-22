@@ -1,0 +1,15 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.earbug.android.apple_music",
+      "sha256_cert_fingerprints": [
+        "3A:AE:CD:43:02:BA:BC:8B:CB:CD:0D:48:AB:27:6A:65:3B:A1:5B:19:98:17:9E:55:7C:16:3E:9A:18:69:95:C8",
+        "8D:DB:DA:06:37:33:5D:2D:7B:3B:34:C9:39:18:6D:8B:CB:7C:EF:B0:F8:F1:5E:D4:24:01:DE:23:22:16:D9:E5",
+        "2E:A1:15:0E:28:DF:86:E4:53:F3:2C:6D:7B:F5:9A:4D:97:27:B5:93:BA:11:6A:45:67:E4:DB:FB:4C:C8:DA:47",
+        "28:B3:57:52:B4:70:A9:15:BD:D8:6C:3E:6A:D1:2D:E7:D7:EE:57:57:5A:D0:80:3A:A6:8C:74:37:CA:EB:7F:2B"
+      ]
+    }
+  }
+]

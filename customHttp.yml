@@ -1,0 +1,19 @@
+customHeaders:
+  - pattern: '/.well-known/apple-app-site-association'
+    headers:
+      - key: 'Content-Type'
+        value: 'application/json'
+      - key: 'Cache-Control'
+        value: 'public, max-age=300'
+  - pattern: '/.well-known/apple-app-site-association.json'
+    headers:
+      - key: 'Content-Type'
+        value: 'application/json'
+      - key: 'Cache-Control'
+        value: 'public, max-age=300'
+  - pattern: '/.well-known/assetlinks.json'
+    headers:
+      - key: 'Content-Type'
+        value: 'application/json'
+      - key: 'Cache-Control'
+        value: 'public, max-age=300'

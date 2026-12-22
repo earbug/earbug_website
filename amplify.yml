@@ -14,5 +14,6 @@ frontend:
      # - 'issue-screenshots/**/*'
       - 'pages/**/*'
       - 'assets/**/*'
+      - '.well-known/**/*'
   cache:
     paths: []
