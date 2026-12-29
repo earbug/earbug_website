@@ -18,3 +18,7 @@ $RECYCLE.BIN/
 # Amplify local artifacts (if `amplify` CLI is ever used locally)
 .amplify/
 amplify/.config/local-*
+
+# Platforms feature pages — removed from the deployed site (dev/main)
+# but kept on disk locally per request; not tracked in git.
+pages/platforms/
