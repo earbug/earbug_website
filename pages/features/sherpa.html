@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sherpa — Earbug</title>
-  <meta name="description" content="Earbug's Sherpa feature. Details coming soon.">
+  <meta name="description" content="Earbug's sherpa feature lets a music fan create a set of songs around a theme, combined with video or audio introductions, to guide others through unfamiliar musical terrain and discover new favorites.">
   <link rel="icon" type="image/svg+xml" href="../../assets/favicon/earbug-icon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon/favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon/favicon-16.png">
@@ -14,6 +14,80 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../css/styles.css?v=2">
+  <style>
+    /* ── Sherpa page layout ───────────────────────────────── */
+    .sherpa-layout {
+      display: grid;
+      grid-template-columns: 1fr 300px;
+      gap: clamp(2.5rem, 6vw, 5rem);
+      align-items: start;
+    }
+
+    /* Sticky image column */
+    .sherpa-image-col {
+      position: sticky;
+      top: calc(var(--header-height) + 2rem);
+    }
+
+    /* Phone frame + glow */
+    .phone-frame {
+      position: relative;
+      max-width: 300px;
+      margin: 0 auto;
+    }
+    .phone-glow {
+      position: absolute;
+      inset: -35%;
+      background: radial-gradient(
+        ellipse at center,
+        rgba(25, 161, 251, 0.55) 0%,
+        rgba(16, 185, 129, 0.25) 40%,
+        transparent 70%
+      );
+      filter: blur(52px);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .phone-frame img {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      display: block;
+    }
+
+    /* Text sections */
+    .sherpa-copy {
+      padding-block-start: 0.25rem;
+    }
+    .sherpa-section {
+      margin-bottom: 2.5rem;
+    }
+    .sherpa-section:last-child {
+      margin-bottom: 0;
+    }
+    .sherpa-section h2 {
+      font-size: clamp(1.1rem, 2vw, 1.3rem);
+      color: var(--color-light);
+      margin-bottom: 0.5rem;
+    }
+    .sherpa-section p {
+      max-width: 68ch;
+    }
+
+    /* Mobile: stack, image above copy */
+    @media (max-width: 860px) {
+      .sherpa-layout {
+        grid-template-columns: 1fr;
+      }
+      .sherpa-image-col {
+        position: static;
+        order: -1;
+      }
+      .phone-frame {
+        max-width: 240px;
+      }
+    }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -77,7 +151,40 @@
     <!-- ============ BODY COPY ============ -->
     <section class="page-content">
       <div class="container">
-        <p>Details on this feature are coming soon. Check back shortly!</p>
+        <div class="sherpa-layout">
+
+          <!-- Text column -->
+          <div class="sherpa-copy">
+            <div class="sherpa-section">
+              <h2>Sherpa Basics</h2>
+              <p>Our sherpa feature lets a music fan create a set of songs around a theme, combined with video or audio introductions in which the sherpa/creator talks about the songs and artists. It's a great way to share your passion and knowledge about music with others, guiding them through unfamiliar musical terrain to discover new favorites.</p>
+            </div>
+
+            <div class="sherpa-section">
+              <h2>Adding Songs</h2>
+              <p>Add songs to your sherpa from your connected streaming service, either from your existing playlists or by searching your streaming platform.</p>
+            </div>
+
+            <div class="sherpa-section">
+              <h2>Adding Video/Audio</h2>
+              <p>Record video or audio in the app with the touch of a button, or upload audio/video files you created in another tool.</p>
+            </div>
+
+            <div class="sherpa-section">
+              <h2>Sharing a Sherpa</h2>
+              <p>Other music fans using the Earbug app will discover your sherpa in the feed on the home page, as your sherpa will be matched to fans who are interested in its artists and genres. You can also copy a link to your sherpa and share it with anyone via email, text messages, etc. Fans who don't have the Earbug app can watch and listen to your sherpa in a browser, for a friction-free sharing experience.</p>
+            </div>
+          </div>
+
+          <!-- Image column -->
+          <div class="sherpa-image-col">
+            <div class="phone-frame">
+              <div class="phone-glow"></div>
+              <img src="../../assets/images/sherpa-feature-image.png" alt="Earbug Sherpa screen showing a themed set of songs with a video introduction from the sherpa" width="300">
+            </div>
+          </div>
+
+        </div>
       </div>
     </section>
   </main>
