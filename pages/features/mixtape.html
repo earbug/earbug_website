@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mixtape — Earbug</title>
-  <meta name="description" content="Earbug's Mixtape feature. Details coming soon.">
+  <meta name="description" content="Earbug's mixtape feature lets you create and share a set of songs with video or audio introductions, re-inventing the mixtape for the streaming age.">
   <link rel="icon" type="image/svg+xml" href="../../assets/favicon/earbug-icon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon/favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon/favicon-16.png">
@@ -14,6 +14,78 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../css/styles.css?v=2">
+  <style>
+    /* ── Mixtape page layout ───────────────────────────────── */
+    .mixtape-layout {
+      display: grid;
+      grid-template-columns: 1fr 300px;
+      gap: clamp(2.5rem, 6vw, 5rem);
+      align-items: start;
+    }
+
+    /* Sticky image column */
+    .mixtape-image-col {
+      position: sticky;
+      top: calc(var(--header-height) + 2rem);
+    }
+
+    .phone-frame {
+      position: relative;
+      max-width: 300px;
+      margin: 0 auto;
+    }
+
+    .phone-glow {
+      position: absolute;
+      inset: -35%;
+      background: radial-gradient(circle, rgba(124, 92, 255, 0.35), transparent 70%);
+      filter: blur(52px);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .phone-frame img {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      display: block;
+    }
+
+    .mixtape-copy {
+      padding-block-start: 0.25rem;
+    }
+
+    .mixtape-section {
+      margin-bottom: 2.5rem;
+    }
+
+    .mixtape-section:last-child {
+      margin-bottom: 0;
+    }
+
+    .mixtape-section h2 {
+      font-size: clamp(1.1rem, 2vw, 1.3rem);
+      color: var(--color-light);
+      margin-bottom: 0.5rem;
+    }
+
+    .mixtape-section p {
+      max-width: 68ch;
+    }
+
+    @media (max-width: 860px) {
+      .mixtape-layout {
+        grid-template-columns: 1fr;
+      }
+      .mixtape-image-col {
+        position: static;
+        order: -1;
+      }
+      .phone-frame {
+        max-width: 240px;
+      }
+    }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -77,7 +149,32 @@
     <!-- ============ BODY COPY ============ -->
     <section class="page-content">
       <div class="container">
-        <p>Details on this feature are coming soon. Check back shortly!</p>
+        <div class="mixtape-layout">
+          <div class="mixtape-copy">
+            <div class="mixtape-section">
+              <h2>Mixtape Basics</h2>
+              <p>Back in the day, we made mixtapes for the people we loved. Why? To share art we loved with people we loved. To send them messages without saying things out loud. So many reasons. Now you can send a friend or a loved one a mixtape, without the need for a cassette tape. Select the songs you want to share. Include video or audio introductions as you like. And send!</p>
+            </div>
+            <div class="mixtape-section">
+              <h2>Adding Songs</h2>
+              <p>Add songs to your mixtape from your connected streaming service, either from your existing playlists or by searching your streaming platform.</p>
+            </div>
+            <div class="mixtape-section">
+              <h2>Adding Video/Audio</h2>
+              <p>Record video or audio in the app with the touch of a button, or upload audio/video files you created in another tool.</p>
+            </div>
+            <div class="mixtape-section">
+              <h2>Sharing a Mixtape</h2>
+              <p>Mixtapes are private, so these aren't shared with other Earbug fans in the feed. Instead, you can copy a link to your mixtape and share it with the recipient via email, text messages, etc. Friends who don't have the Earbug app can watch and listen to your mixtape in a browser, for a friction-free sharing experience.</p>
+            </div>
+          </div>
+          <div class="mixtape-image-col">
+            <div class="phone-frame">
+              <div class="phone-glow"></div>
+              <img src="../../assets/images/mixtape-feature-image.png" alt="Earbug Mixtape screen showing a shared set of songs with a video introduction" width="300">
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   </main>
